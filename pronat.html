@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pronat</title>
+    <link rel="stylesheet" href="pronat.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Pronat</h1>
+            <nav>
+                <a href="home.html">Ballina</a>
+                <a href="aboutus.html">Rreth Nesh</a>
+                <a href="contact.html">Kontakti</a>
+                <a href="realestate.html">Real Estate</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="filters">
+        <div class="container">
+            <h2>Gjej pronen tende te endrrave</h2>
+            <form id="filter-form">
+                <label for="price-range">Cakto Çmimin :</label>
+                <input type="range" id="price-range" min="140000" max="540000" value="300000" step="30000">
+                <span id="price-label"></span>
+                <br>
+                <label for="bedrooms">Dhoma Gjumi :</label>
+                <select id="bedrooms">
+                    <option value="2">2 Dhoma Gjumi</option>
+                    <option value="3">3 Dhoma Gjumi</option>
+                    <option value="4">4 Dhoma Gjumi</option>
+                </select>
+                <button type="submit">Kerkoni</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="property-list">
+        <div class="container">
+            <h2>Shtepite ne dispozicion</h2>
+            <div class="property-grid" id="property-grid">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Real Estate Inc.</p>
+        </div>
+    </footer>
+
+    <script src="pronat.js"></script>
+</body>
+</html>
