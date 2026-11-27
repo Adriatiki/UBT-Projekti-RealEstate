@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login</title>
+  <link rel="stylesheet" href="login.css">
+  <script src="login.js" defer></script>
+</head>
+<body>
+<header>
+  <h2>Login</h2>
+  <nav>
+    <nav>
+        <a href="home.html">Ballina</a>
+        <a href="rrethnesh.html">Rreth Nesh</a>
+        <a href="contact.html">Kontakti</a>
+        <a href="pronat.html">Pronat</a>
+        <a href="realestate.html">Real Estate</a> 
+    </nav>
+  </nav>
+</header>
+<main>
+  <section class="form-box">
+    <h1>Mire se u ktheve!</h1>
+    <p>Kycu ne llogarine tende.</p>
+    <form id="loginForm">
+      <label>Email</label>
+      <input type="email" required placeholder="Email">
+      <label>Fjalekalimi</label>
+      <input type="password" id="pass" required placeholder="Fjalëkalimi">
+      <button type="button" onclick="showPass()">Shfaq</button>
+      <button type="submit">Hyr</button>
+    </form>
+    <p>Nuk ke llogari? <a href="register.html">Regjistrohu</a></p>
+    <p id="message"></p>
+  </section>
+</main>
+   <footer><p>&copy; 2024 Real Estate Inc.</p></footer>
+</body>
+</html>
