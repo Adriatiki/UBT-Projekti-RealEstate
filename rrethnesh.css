@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    }
+
+header {
+    background-color: #333;
+    padding: 15px 0;
+    padding: 10px 0;
+    }
+
+header .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+header h1 {
+    font-size: 24px;
+    color: #f4f4f4;
+    }
+
+header nav ul {
+    list-style: none;
+    text-align: center;
+    }
+
+header nav ul li {
+    display: inline;
+    margin: 0 15px;
+    }
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    }
+
+#about-us {
+    background-color: white;
+    padding: 50px 20px;
+    text-align: center;
+    }
+
+#about-us h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    }
+
+#about-us p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    }
+
+#about-us h2 {
+    font-size: 30px;
+    margin-top: 40px;
+    }
+
+#about-us h3 {
+    font-size: 24px;
+    margin-top: 30px;
+    }
+
+.team {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    }
+
+.team-member {
+    text-align: center;
+    max-width: 200px;
+    }
+
+.team-member img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    border: 5px solid #2c3e50;
+    }
+
+.team-member p {
+    margin-top: 10px;
+    font-weight: bold;
+    }
+
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    }
+
+@media (max-width: 768px) {
+    .team {
+        flex-direction: column;
+    }
+
+    header nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+    }
