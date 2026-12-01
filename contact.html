@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontakti</title>
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>Kontakti</h1>
+        <nav>
+          <a href="home.html">Ballina</a>
+          <a href="aboutus.html">Rreth Nesh</a>
+          <a href="pronat.html">Pronat</a>
+        </nav>
+      </div>
+    </header>
+    <br />
+    <br />
+
+    <section class="intro">
+      <h2>
+        Mire Se Vini ne Partenerin Tuaj Te Besuar Te Pasurive Te Paluajtshme
+      </h2>
+      <p>
+        Po Kerkoni Shtepine Tuaj Te Endrrave Apo jeni te Interesuar Te Shesni
+        Pronen Tuaj? Ne jemi Ketu Per Te Ndihmuar.
+      </p>
+      <p>
+        Na Kontaktoni Tani Per Te Marre Zgjidhje Te Personalizuara Te Pasurive
+        Te Paluajtshme!
+      </p>
+    </section>
+    <br />
+
+    <section id="contact" class="contact-form">
+      <h3>Na Kontaktoni</h3>
+      <form id="contact-form" method="POST" action="your-server-endpoint">
+        <div class="form-group">
+          <label for="name">Emri Mbiemri</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            placeholder="Jepni Emrin Dhe Mbiemrin"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email"
+            >Email
+            <address></address
+          ></label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required-placeholder="Jepni Email"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Mesazhi</label>
+          <textarea
+            id="message"
+            name="message"
+            required
+            placeholder="Shkruani Mesazhin Tuaj Kestu"
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <button type="submit">Dergo Mesazhin</button>
+        </div>
+      </form>
+    </section>
+    <br />
+    <br />
+
+    <div
+      id="customAlert"
+      style="
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        border: 2px solid #4caf50;
+        box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        z-index: 1000;
+        max-width: 90%;
+        width: 300px;
+      "
+    >
+      <p
+        id="alertMessage"
+        style="font-family: Arial, sans-serif; font-size: 16px; color: #333"
+      >
+        Mesazhi juaj është dërguar! <br />Ne do ua kthehemi së shpejti.
+      </p>
+      <button
+        onclick="closeAlert()"
+        style="
+          margin-top: 15px;
+          padding: 10px 20px;
+          background-color: #007bff;
+          color: white;
+          border: none;
+          border-radius: 5px;
+          cursor: pointer;
+          font-size: 16px;
+          font-family: Arial, sans-serif;
+          transition: all 0.5s ease;
+        "
+      >
+        OK
+      </button>
+    </div>
+
+    <div
+      id="overlay"
+      style="
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+      "
+    ></div>
+
+    <footer>
+      <p>&copy; 2024 Real Estate Inc.</p>
+    </footer>
+    <script src="contact.js"></script>
+  </body>
+</html>
